@@ -1,0 +1,2 @@
+This is a Python script that utilizes the 'tkinter' library to create a graphical user interface (GUI) for a hospital management system. 
+The script allows users to interact with the hospital system through the GUI while connecting to a MySQL database and performs various operations related to registration, appointment scheduling, viewing doctors' information, available services, modifying data, and deleting records. 
