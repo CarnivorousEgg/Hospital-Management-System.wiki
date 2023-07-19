@@ -1,2 +1,1 @@
-
-![image](https://github.com/CarnivorousEgg/Hospital-Management-System/assets/138609213/3ee86571-be2b-491f-bf18-3ceb3aa906a8)
+![image](https://github.com/CarnivorousEgg/Hospital-Management-System/assets/138609213/d1eb2656-d5c7-408e-9747-074d54fd1f26)
